@@ -1,0 +1,799 @@
+{
+  "defaultAccounts": {
+    "receivable": "31121000-Clientes Nacionais",
+    "payable": "32110000-Fornecedores"
+  },
+  "countryCode": "ao",
+  "name": "Angola - Plano de Contas FB-v1",
+  "tree": {
+    "1-Imobilizado": {
+      "11-Imobilizado": {
+        "112-Edificios E Outras Construcoes": {
+          "1123-Instalacoes": {
+            "account_number": "11230000",
+            "accountType": "Fixed Asset"
+          },
+          "account_number": "112",
+          "isGroup": 1
+        },
+        "114-Equipamento De Carga E Transporte": {
+          "account_number": "114",
+          "accountType": "Fixed Asset",
+          "isGroup": 1
+        },
+        "115-Equipamento Administrativo": {
+          "1151-Equipamento Informatico": {
+            "account_number": "11510000",
+            "accountType": "Fixed Asset"
+          },
+          "1153-Mobiliario": {
+            "account_number": "11530000",
+            "accountType": "Fixed Asset"
+          },
+          "account_number": "115",
+          "accountType": "Fixed Asset",
+          "isGroup": 1
+        },
+        "account_number": "11",
+        "accountType": "Fixed Asset",
+        "isGroup": 1
+      },
+      "12-Imobilizacoes Incorporeas": {
+        "123-Propriedade Industrial E Outros": {
+          "1232-Licenca De Software": {
+            "account_number": "12320000",
+            "accountType": "Fixed Asset"
+          },
+          "account_number": "123",
+          "accountType": "Fixed Asset",
+          "isGroup": 1
+        },
+        "129-Outras Imobilizacoes Incorporeas": {
+          "1291-Outras Imobilizacoes Incorporeas": {
+            "account_number": "12910000",
+            "accountType": "Fixed Asset"
+          },
+          "account_number": "129",
+          "accountType": "Fixed Asset",
+          "isGroup": 1
+        },
+        "account_number": "12",
+        "accountType": "Fixed Asset",
+        "isGroup": 1
+      },
+      "14-Imobilizacoes Em Curso": {
+        "141-Imobilizacoes Em Curso": {
+          "1411-Obra Em Curso": {
+            "account_number": "14100000",
+            "isGroup": 1
+          },
+          "account_number": "141",
+          "isGroup": 1
+        },
+        "account_number": "14",
+        "isGroup": 1
+      },
+      "18-Amortizacoes Acumuladas": {
+        "181-Imobilizacoes Corporeas": {
+          "1812-AA Edificios E Outras Construcoes": {
+            "account_number": "18120000",
+            "accountType": "Accumulated Depreciation"
+          },
+          "1814-AA Equipamento De Carga E Transporte": {
+            "account_number": "18140000",
+            "accountType": "Accumulated Depreciation"
+          },
+          "1815-AA Equipamento Informatico": {
+            "account_number": "18151000",
+            "accountType": "Accumulated Depreciation"
+          },
+          "18153-AA Mobiliario": {
+            "account_number": "18153000",
+            "accountType": "Accumulated Depreciation"
+          },
+          "1819-AA Outras Amortizacoes Acumuladas": {
+            "account_number": "18191000",
+            "accountType": "Accumulated Depreciation"
+          },
+          "account_number": "181",
+          "isGroup": 1
+        },
+        "182-Imobilizacoes Incorporeas": {
+          "1824-AA Software": {
+            "account_number": "18243000",
+            "accountType": "Accumulated Depreciation"
+          },
+          "account_number": "182",
+          "isGroup": 1
+        },
+        "account_number": "18",
+        "isGroup": 1
+      },
+      "account_number": "1",
+      "rootType": "Asset",
+      "isGroup": 1
+    },
+    "2-Existencias": {
+      "21-Compras": {
+        "211-Materias Primas, Materiais e de Consumo": {
+          "account_number": "211",
+          "isGroup": 1
+        },
+        "212-Mercadorias": {
+          "account_number": "212",
+          "isGroup": 1
+        },
+        "account_number": "21",
+        "accountType": "Stock",
+        "isGroup": 1
+      },
+      "22-Materias Primas, Subsidiarias e de Consumo": {
+        "221-Materias Primas": { "account_number": "221", "isGroup": 1 },
+        "222-Materias Subsidiarias": { "account_number": "222", "isGroup": 1 },
+        "223-Materiais Diversos": { "account_number": "223", "isGroup": 1 },
+        "224-Embalagens de Consumo": { "account_number": "224", "isGroup": 1 },
+        "225-Outros Materiais": { "account_number": "225", "isGroup": 1 },
+        "account_number": "22",
+        "isGroup": 1
+      },
+      "23-Produtos e Trabalhos Em Curso": {
+        "231-Produtos e Trabalhos Em Curso": {
+          "account_number": "23100000",
+          "accountType": "Stock Adjustment"
+        },
+        "account_number": "23",
+        "isGroup": 1
+      },
+      "24-Produtos Acabados e Intermedios": {
+        "241-Produtos Acabados": { "account_number": "241", "isGroup": 1 },
+        "242-Produtos Intermedios": { "account_number": "242", "isGroup": 1 },
+        "249-Produto Acabado e Intermedio Em Poder De Terceiros": { "account_number": "249", "isGroup": 1 },
+        "account_number": "24",
+        "isGroup": 1
+      },
+      "25-Sub-Produtos, Desperdicios, Residuos e Refugos": {
+        "251-Sub-Produtos": { "account_number": "251", "isGroup": 1 },
+        "252-Desperdicios, Residuos e Refugos": { "account_number": "252", "isGroup": 1 },
+        "account_number": "25",
+        "isGroup": 1
+      },
+      "26-Mercadorias": {
+        "261-Armazem 01": { "account_number": "261", "isGroup": 1 },
+        "269-Mercadorias Em Poder de Terceiros": { "account_number": "269", "isGroup": 1 },
+        "account_number": "26",
+        "isGroup": 1
+      },
+      "27-Materias Primas, Mercadorias e Materiais em Transito": {
+        "271-Materias Primas Em Transito": { "account_number": "271", "isGroup": 1 },
+        "272-Outros Materiais Em Transito": { "account_number": "272", "isGroup": 1 },
+        "273-Mercadorias Em Transito": { "account_number": "273", "isGroup": 1 },
+        "account_number": "27",
+        "isGroup": 1
+      },
+      "28-Adiantamentos Por Conta de Compras": {
+        "281-Adiantamentos P Compras Materias Primas": { "account_number": "281", "isGroup": 1 },
+        "282-Adiantamentos P Compras Mercadorias": { "account_number": "282", "isGroup": 1 },
+        "account_number": "28",
+        "isGroup": 1
+      },
+      "29-Provisao Para Depreciacao de Mercadorias": {
+        "292-Provisao Depreciacao Materias Primas, Subs, Consumo": { "account_number": "292", "isGroup": 1 },
+        "293-Provisao Depreciacao Produto e Trabalho Em Curso": { "account_number": "293", "isGroup": 1 },
+        "294-Provisao Depreciacao Produtos Acabados e Intermedios": { "account_number": "294", "isGroup": 1 },
+        "295-Provisao Depreciacao Subprodutos e Desperdicios": { "account_number": "295", "isGroup": 1 },
+        "296-Provisao Depreciacao Mercadorias": { "account_number": "296", "isGroup": 1 },
+        "account_number": "29",
+        "isGroup": 1
+      },
+      "account_number": "2",
+      "rootType": "Asset",
+      "isGroup": 1
+    },
+    "3-Terceiros": {
+      "31-Clientes": {
+        "311-Clientes Nacionais C/C": {
+          "31121-Clientes Nacionais": {
+            "account_number": "31121000",
+            "accountType": "Receivable"
+          },
+          "account_number": "311",
+          "isGroup": 1
+        },
+        "312-Clientes Estrangeiros C/C": {
+          "3120-Clientes Estrangeiros": { "account_number": "31200000" },
+          "account_number": "312",
+          "isGroup": 1
+        },
+        "account_number": "31",
+        "isGroup": 1
+      },
+      "32-Fornecedores": {
+        "321-Fornecedores Nacionais": {
+          "3211-Fornecedores": {
+            "account_number": "32110000",
+            "accountType": "Payable"
+          },
+          "account_number": "321",
+          "isGroup": 1
+        },
+        "322-Fornecedores Estrangeiros": { "account_number": "322", "isGroup": 1 },
+        "328-Fornecedores C Facturas em Recepcao e Conferencia": {
+          "3281-Facturas em Recepcao em Conferencia": {
+            "account_number": "32810000",
+            "accountType": "Stock Received But Not Billed"
+          },
+          "account_number": "328",
+          "isGroup": 1
+        },
+        "329-Fornecedores C Saldos Devedores": { "account_number": "329", "isGroup": 1 },
+        "account_number": "32",
+        "isGroup": 1
+      },
+      "33-Emprestimos": {
+        "331-Emprestimos Bancarios": { "account_number": "331", "isGroup": 1 },
+        "332-Emprestimos Por Obrigacoes": { "account_number": "332", "isGroup": 1 },
+        "333-Emprestimos Por Titulos de Participacao": { "account_number": "333", "isGroup": 1 },
+        "339-Outros Emprestimos Obtidos": { "account_number": "339", "isGroup": 1 },
+        "account_number": "33",
+        "isGroup": 1
+      },
+      "34-Estado": {
+        "341-Imposto Sobre Lucros": {
+          "3411-I Industrial - Imposto Corrente": { "account_number": "34110000" },
+          "3412-I Industrial - Pagamentos Por Conta": { "account_number": "34120000" },
+          "3413-I Industrial - Retencao A Liquidar": { "account_number": "34130000" },
+          "3414-I Industrial - Retencao A Justificar Clientes": { "account_number": "34140000" },
+          "3415-I Industrial - Retencao A Deduzir Estado": { "account_number": "34150000" },
+          "3419-I Industrial - Pagamentos Por Conta (2)": { "account_number": "34190000" },
+          "account_number": "341",
+          "isGroup": 1
+        },
+        "342-Imposto de Producao e Consumo": {
+          "3421-Imposto De Producao E Consumo": {
+            "account_number": "34210000",
+            "accountType": "Tax"
+          },
+          "account_number": "342",
+          "isGroup": 1
+        },
+        "343-Imposto de Rendimento de Trabalho": {
+          "3431-Imposto De Rendimento De Trabalho Dependentes": { "account_number": "34310000" },
+          "account_number": "343",
+          "isGroup": 1
+        },
+        "345-Imposto Sobre o Valor Acrescentado": {
+          "3451-IVA Suportado": { "account_number": "34510000", "accountType": "Tax" },
+          "3452-IVA Dedutivel": { "account_number": "34520000", "accountType": "Tax" },
+          "3453-IVA Liquidado": { "account_number": "34530000", "accountType": "Tax" },
+          "3456-IVA a Pagar": { "account_number": "34560000", "accountType": "Tax" },
+          "account_number": "345",
+          "isGroup": 1
+        },
+        "346-Instituto Nacional de Seguranca Social": {
+          "3461-Instituto Nacional de Seguranca Social": { "account_number": "34610000" },
+          "account_number": "346",
+          "isGroup": 1
+        },
+        "347-Imposto Do Selo": {
+          "3471-Imposto Do Selo": { "account_number": "34710000" },
+          "account_number": "347",
+          "isGroup": 1
+        },
+        "348-Subsidios A Precos": { "account_number": "348", "isGroup": 1 },
+        "349-Outros Impostos": {
+          "3491-Imposto Predial Urbano": { "account_number": "34910000" },
+          "account_number": "349",
+          "isGroup": 1
+        },
+        "account_number": "34",
+        "isGroup": 1
+      },
+      "35-Entidades Participante E Participadas": {
+        "351-Entidades Participantes": { "account_number": "351", "isGroup": 1 },
+        "352-Entidades Participadas": { "account_number": "352", "isGroup": 1 },
+        "account_number": "35",
+        "isGroup": 1
+      },
+      "36-Pessoal": {
+        "361-Pessoal - Remuneracoes": {
+          "3611-Salarios a Receber": { "account_number": "36110000" },
+          "account_number": "361",
+          "isGroup": 1
+        },
+        "362-Pessoal - Participacao Nos Resultados": { "account_number": "362", "isGroup": 1 },
+        "363-Pessoal - Adiantamentos": {
+          "3631-Adiantamentos Pessoal": { "account_number": "36310000" },
+          "account_number": "363",
+          "isGroup": 1
+        },
+        "369-Pessoal - Outros": { "account_number": "369", "isGroup": 1 },
+        "account_number": "36",
+        "rootType": "Liability",
+        "isGroup": 1
+      },
+      "37-Outros Valores A Receber E A Pagar": {
+        "371-Compras de Imobilizado": { "account_number": "371", "isGroup": 1 },
+        "372-Vendas de Imobilizado": { "account_number": "372", "isGroup": 1 },
+        "373-Proveitos a Facturar": { "account_number": "373", "isGroup": 1 },
+        "374-Encargos a Repartir Por Periodos Futuros": { "account_number": "374", "isGroup": 1 },
+        "375-Encargos a Pagar": { "account_number": "375", "isGroup": 1 },
+        "376-Proveitos a Repartir Por Periodos Futuros": { "account_number": "376", "isGroup": 1 },
+        "377-Contas Transitorias": {
+          "3771-IPC Temporario": { "account_number": "37710000", "accountType": "Temporary" },
+          "account_number": "377",
+          "isGroup": 1
+        },
+        "379-Outros Valores a Receber e a Pagar": { "account_number": "379", "isGroup": 1 },
+        "account_number": "37",
+        "isGroup": 1
+      },
+      "38-Provisoes Para Cobrancas Duvidosas": {
+        "381-Provisoes Para Clientes": { "account_number": "381", "isGroup": 1 },
+        "382-Provisoes Para Saldos Devedores de Fornecedores": { "account_number": "382", "isGroup": 1 },
+        "383-Provisoes Para Participantes e Participadas": { "account_number": "383", "isGroup": 1 },
+        "384-Provisoes Para Dividas do Pessoal": { "account_number": "384", "isGroup": 1 },
+        "389-Provisoes Outros Saldos a Receber": { "account_number": "389", "isGroup": 1 },
+        "account_number": "38",
+        "isGroup": 1
+      },
+      "39-Provisoes Para Outros Riscos e Encargos": {
+        "391-Provisao para Pensoes": { "account_number": "391", "isGroup": 1 },
+        "392-Provisao Para Processos Judiciais Em Curso": { "account_number": "392", "isGroup": 1 },
+        "393-Provisao Para Acidentes de Trabalho": { "account_number": "393", "isGroup": 1 },
+        "394-Provisao Para Garantias Dadas a Clientes": { "account_number": "394", "isGroup": 1 },
+        "399-Provisoes Para Outros Riscos e Encargos": { "account_number": "399", "isGroup": 1 },
+        "account_number": "39",
+        "isGroup": 1
+      },
+      "account_number": "3",
+      "rootType": "Liability",
+      "isGroup": 1
+    },
+    "4-Meios Monetarios": {
+      "41-Titulos Negociaveis": {
+        "411-Accoes": { "account_number": "411", "isGroup": 1 },
+        "412-Obrigacoes": {
+          "413-Titulos da Divida Publica": { "account_number": "413", "isGroup": 1 },
+          "account_number": "412",
+          "isGroup": 1
+        },
+        "account_number": "41",
+        "isGroup": 1
+      },
+      "42-Depositos a Prazo": {
+        "421-Depositos a Prazo - Moeda Nacional": { "account_number": "421", "isGroup": 1 },
+        "422-Depositos a Prazo - Moeda Estrangeira": { "account_number": "422", "isGroup": 1 },
+        "account_number": "42",
+        "isGroup": 1
+      },
+      "43-Depositos A Ordem": {
+        "431-Depositos A Ordem - Moeda Nacional": {
+          "4310-Depositos A Ordem - Moeda Nacional Banco 1": { "account_number": "43100000" },
+          "4311-Depositos A Ordem - Moeda Nacional Banco 2": { "account_number": "43110000" },
+          "4312-Depositos A Ordem - Moeda Nacional Banco 3": { "account_number": "43120000" },
+          "4313-TPA": { "account_number": "43130000", "accountType": "Bank" },
+          "account_number": "431",
+          "accountType": "Bank",
+          "isGroup": 1
+        },
+        "432-Depositos A Ordem - Moeda Estrangeira": { "account_number": "432", "isGroup": 1 },
+        "account_number": "43",
+        "accountType": "Bank",
+        "isGroup": 1
+      },
+      "44-Outros Depositos": {
+        "441-Outros Depositos - Moeda Nacional": { "account_number": "441", "isGroup": 1 },
+        "442-Outros Depositos - Moeda Estrangeira": { "account_number": "442", "isGroup": 1 },
+        "account_number": "44",
+        "isGroup": 1
+      },
+      "45-Caixa": {
+        "451-Fundo de Maneio": {
+          "4511-Caixa Kwanza": { "account_number": "45110000", "accountType": "Cash" },
+          "4512-Caixa Dolares": { "account_number": "45120000", "accountType": "Cash" },
+          "account_number": "451",
+          "isGroup": 1
+        },
+        "452-Valores Para Deposito": { "account_number": "452", "isGroup": 1 },
+        "453-Valores Destinados a Pagamentos Especificos": { "account_number": "453", "isGroup": 1 },
+        "458-Contas Transitorias": { "account_number": "458", "isGroup": 1 },
+        "account_number": "45",
+        "isGroup": 1
+      },
+      "49-Provisoes Para Aplicacoes De Tesouraria": {
+        "491-Titulos Negociaveis": { "account_number": "491", "isGroup": 1 },
+        "492-Outras Aplicacoes de Tesouraria": { "account_number": "492", "isGroup": 1 },
+        "account_number": "49",
+        "isGroup": 1
+      },
+      "account_number": "4",
+      "rootType": "Asset",
+      "isGroup": 1
+    },
+    "5-Capital e Reservas": {
+      "51-Capital": { "account_number": "51", "isGroup": 1 },
+      "52-Accoes / Quotas Proprias": {
+        "521-Valor Nominal": { "account_number": "521", "isGroup": 1 },
+        "522-Descontos": { "account_number": "522", "isGroup": 1 },
+        "523-Premios": { "account_number": "523", "isGroup": 1 },
+        "account_number": "52",
+        "isGroup": 1
+      },
+      "53-Premios": { "account_number": "53", "isGroup": 1 },
+      "54-Prestacoes Suplementares": { "account_number": "54", "isGroup": 1 },
+      "55-Reservas Legais": { "account_number": "55", "isGroup": 1 },
+      "56-Reservas de Reavaliacao": {
+        "561-Reservas de Reavaliacao - Autonomas": { "account_number": "561", "isGroup": 1 },
+        "562-Reservas de Reavaliacao - Legais": { "account_number": "562", "isGroup": 1 },
+        "account_number": "56",
+        "isGroup": 1
+      },
+      "57-Reservas Com Fins Especiais": { "account_number": "57", "isGroup": 1 },
+      "58-Reservas Livres": { "account_number": "58", "isGroup": 1 },
+      "account_number": "5",
+      "rootType": "Equity",
+      "isGroup": 1
+    },
+    "6-Proveitos Por Natureza": {
+      "61-Vendas": {
+        "611-Produtos Acabados e Intermedios": {
+          "6111-Vendas": { "account_number": "61110000", "accountType": "Income" },
+          "6112-Restauracao": { "account_number": "61120000", "accountType": "Income" },
+          "account_number": "611",
+          "isGroup": 1
+        },
+        "612-Subprodutos, Desperdicios e Refugos": { "account_number": "612", "isGroup": 1 },
+        "613-Mercadorias": { "account_number": "613", "isGroup": 1 },
+        "614-Embalagens de Consumo": { "account_number": "614", "isGroup": 1 },
+        "615-Subsidios a Precos": { "account_number": "615", "isGroup": 1 },
+        "617-Devolucoes": { "account_number": "617", "isGroup": 1 },
+        "619-Descontos e Abatimentos": { "account_number": "619", "isGroup": 1 },
+        "account_number": "61",
+        "isGroup": 1
+      },
+      "62-Prestacoes de Servicos": {
+        "621-Servicos Principais": {
+          "6211-Servicos Principais": { "account_number": "62110000", "accountType": "Income" },
+          "account_number": "621",
+          "isGroup": 1
+        },
+        "622-Servicos Secundarios": { "account_number": "622", "isGroup": 1 },
+        "628-Descontos e Abatimentos": { "account_number": "628", "isGroup": 1 },
+        "account_number": "62",
+        "isGroup": 1
+      },
+      "63-Outros Proveitos Operacionais": {
+        "631-Servicos Suplementares": {
+          "6311-Aluguer Espaco": { "account_number": "63110000", "accountType": "Income" },
+          "6312-Cedencia de Equipamento": { "account_number": "63120000", "accountType": "Income" },
+          "account_number": "631",
+          "isGroup": 1
+        },
+        "632-Royalties": { "account_number": "632", "isGroup": 1 },
+        "633-Subisidios a Exploracao": { "account_number": "633", "isGroup": 1 },
+        "634-Subisidios a Investimento": { "account_number": "634", "isGroup": 1 },
+        "638-Outros Proveitos Operacionais": { "account_number": "638", "isGroup": 1 },
+        "account_number": "63",
+        "isGroup": 1
+      },
+      "64-Variacao Nos Produtos Acabados e Vias de Fabrico": {
+        "641-Produtos e Trabalhos Em Curso": {
+          "6411-Variacao de Produtos e Trabalhos Em Curso": {
+            "account_number": "64110000",
+            "accountType": "Stock Adjustment"
+          },
+          "account_number": "641",
+          "isGroup": 1
+        },
+        "642-Produtos Acabados": { "account_number": "642", "isGroup": 1 },
+        "643-Produtos Intermedios": { "account_number": "643", "isGroup": 1 },
+        "account_number": "64",
+        "isGroup": 1
+      },
+      "65-Trabalhos Para a Propria Empresa": {
+        "651-Para Imobilizado": { "account_number": "651", "isGroup": 1 },
+        "652-Para Encargos a Repartir Em Periodos Futuros": { "account_number": "652", "isGroup": 1 },
+        "account_number": "65",
+        "isGroup": 1
+      },
+      "66-Proveitos e Ganhos Financeiros Gerais": {
+        "661-Juros": { "account_number": "661", "isGroup": 1 },
+        "662-Diferencas de Cambio Favoraveis": {
+          "6621-Diferencas de Cambio Favoraveis Realizadas": { "account_number": "66210000", "accountType": "Income" },
+          "6622-Diferencas de Cambio Favoraveis Nao Realizadas": { "account_number": "66220000", "accountType": "Income" },
+          "account_number": "662",
+          "isGroup": 1
+        },
+        "663-Descontos de Pronto Pagamento Obtidos": { "account_number": "663", "isGroup": 1 },
+        "664-Rendimentos de Investimento em Imoveis": { "account_number": "664", "isGroup": 1 },
+        "665-Rendimentos de Participacoes de Capital": { "account_number": "665", "isGroup": 1 },
+        "666-Ganhos na Alienacao de Participacoes Financeiras": { "account_number": "666", "isGroup": 1 },
+        "667-Reposicao de Provisoes": { "account_number": "667", "isGroup": 1 },
+        "account_number": "66",
+        "isGroup": 1
+      },
+      "67-Proveitos e Ganhos Financeiros em Filiais e Associadas": {
+        "671-Rendimentos de Participacao de Capital": { "account_number": "671", "isGroup": 1 },
+        "account_number": "67",
+        "isGroup": 1
+      },
+      "68-Outros Proveitos e Ganhos Nao Operacionais": {
+        "681-Reposicao De Provisoes": { "account_number": "681", "isGroup": 1 },
+        "682-Anulacao de Amortizacoes Extraordinarias": { "account_number": "682", "isGroup": 1 },
+        "683-Ganhos Em Imobilizacoes": { "account_number": "683", "isGroup": 1 },
+        "684-Ganhos Em Existencias": { "account_number": "684", "isGroup": 1 },
+        "685-Beneficios de Penalidades Contratuais": { "account_number": "685", "isGroup": 1 },
+        "688-Descontinuidade De Operacoes": { "account_number": "688", "isGroup": 1 },
+        "689-Alteracoes de Politicas Contabilisticas": { "account_number": "689", "isGroup": 1 },
+        "account_number": "68",
+        "isGroup": 1
+      },
+      "69-Proveitos e Ganhos Extraordinarios": {
+        "691-Ganhos Resultantes de Catastrofes Naturais": { "account_number": "691", "isGroup": 1 },
+        "692-Ganhos Resultantes de Convulsoes Politicas": { "account_number": "692", "isGroup": 1 },
+        "693-Ganhos Resultantes de Expropriacoes": { "account_number": "693", "isGroup": 1 },
+        "694-Ganhos Resultantes de Sinistros": { "account_number": "694", "isGroup": 1 },
+        "695-Subsidios": { "account_number": "695", "isGroup": 1 },
+        "696-Anulacao de Passivos Nao Exigiveis": { "account_number": "696", "isGroup": 1 },
+        "account_number": "69",
+        "isGroup": 1
+      },
+      "account_number": "6",
+      "rootType": "Income",
+      "isGroup": 1
+    },
+    "7-Custos Por Natureza": {
+      "71-Custo das Mercadorias Vendidas e Materias Consumidas": {
+        "711-Materia Prima": {
+          "7111-Custo das Existencias Vendidas e Consumidas": {
+            "account_number": "71110000",
+            "accountType": "Cost of Goods Sold"
+          },
+          "account_number": "711",
+          "isGroup": 1
+        },
+        "712-Materias Subsidiarias": {
+          "7112-Diferencas de Reavaliacao Stocks": {
+            "account_number": "71120000",
+            "accountType": "Expenses Included In Valuation"
+          },
+          "account_number": "712",
+          "isGroup": 1
+        },
+        "713-Materiais Diversos": { "account_number": "713", "isGroup": 1 },
+        "714-Embalagens de Consumo": { "account_number": "714", "isGroup": 1 },
+        "715-Outros Materiais": { "account_number": "715", "isGroup": 1 },
+        "account_number": "71",
+        "isGroup": 1
+      },
+      "72-Custos Com O Pessoal": {
+        "721-Remuneracoes Orgaos Sociais": { "account_number": "721", "isGroup": 1 },
+        "722-Remuneracoes Pessoal": {
+          "7221-Ordenados e Salarios": { "account_number": "72210000", "accountType": "Expense" },
+          "account_number": "722",
+          "isGroup": 1
+        },
+        "723-Pensoes": { "account_number": "723", "isGroup": 1 },
+        "724-Premios Para Pensoes": { "account_number": "724", "isGroup": 1 },
+        "725-Encargos Sobre Remuneracoes": {
+          "7252-Seguranca Social": { "account_number": "72520000", "accountType": "Expense" },
+          "account_number": "725",
+          "isGroup": 1
+        },
+        "726-Seguro de Acidentes de Trabalho e Doencas Profissionais": {
+          "7261-Seguro de Acidentes de Trabalho e Doencas Profissionais": { "account_number": "72610000", "accountType": "Expense" },
+          "account_number": "726",
+          "isGroup": 1
+        },
+        "727-Formacao do Pessoal": {
+          "7271-Formacao do Pessoal": { "account_number": "72710000", "accountType": "Expense" },
+          "account_number": "727",
+          "isGroup": 1
+        },
+        "728-Outras Despesas Com O Pessoal": {
+          "7281-Refeitorio e Alimentacao Pessoal": { "account_number": "72810000", "accountType": "Expense" },
+          "account_number": "728",
+          "isGroup": 1
+        },
+        "account_number": "72",
+        "isGroup": 1
+      },
+      "73-Amortizacoes do Exercicio": {
+        "731-Imobilizacoes Corporeas": {
+          "7312-Edificios": { "account_number": "73120000", "accountType": "Depreciation" },
+          "7313-Equipamento Basico": { "account_number": "73130000", "accountType": "Depreciation" },
+          "7314-Equipamento De Carga E Transporte": { "account_number": "73140000", "accountType": "Depreciation" },
+          "73151-Equipamento Informatico": { "account_number": "73151000", "accountType": "Depreciation" },
+          "73153-Moveis E Utensilios": { "account_number": "73153000", "accountType": "Depreciation" },
+          "73154-Equipamento Comunicacao": { "account_number": "73154000", "accountType": "Depreciation" },
+          "73155-Outros Equipamentos": { "account_number": "73155000", "accountType": "Depreciation" },
+          "7319-Outras Amortizacoes e Encargos": { "account_number": "73190000", "accountType": "Depreciation" },
+          "account_number": "731",
+          "isGroup": 1
+        },
+        "732-Amortizacoes Do Exercicio - Incorporeas": {
+          "7324-Amortizacao Exercicio - Software": { "account_number": "73240000", "accountType": "Depreciation" },
+          "7329-Outras Despesas Incorporeas": { "account_number": "73290000", "accountType": "Depreciation" },
+          "account_number": "732",
+          "isGroup": 1
+        },
+        "account_number": "73",
+        "isGroup": 1
+      },
+      "75-Outros Custos E Perdas Operacionais": {
+        "751-Sub-Contratos": {
+          "7511-Subcontratos": { "account_number": "75110000", "accountType": "Expense" },
+          "account_number": "751",
+          "isGroup": 1
+        },
+        "752-Fornecimentos e Servicos De Terceiros": {
+          "75211-Agua": { "account_number": "75211000", "accountType": "Expense" },
+          "75212-Electricidade": { "account_number": "75212000", "accountType": "Expense" },
+          "75213-Combustivel - Viaturas": { "account_number": "75213000", "accountType": "Expense" },
+          "752141-Conservacao E Reparacao - Edificios": { "account_number": "75214100", "accountType": "Expense" },
+          "752142-Conservacao E Reparacao - Viaturas": { "account_number": "75214200", "accountType": "Expense" },
+          "752143-Conservacao E Reparacao - Equipamento": { "account_number": "75214300", "accountType": "Expense" },
+          "75215-Material Proteccao, Seg.E Conforto": { "account_number": "75215000", "accountType": "Expense" },
+          "75216-Ferrament.E Utensilios Desg.Rapido": { "account_number": "75216000", "accountType": "Expense" },
+          "75217-Material De Escritorio": { "account_number": "75217000", "accountType": "Expense" },
+          "75218-Livros E Documentacao Tecnica": { "account_number": "75218000", "accountType": "Expense" },
+          "75219-Outros Fornecimentos": { "account_number": "75219000", "accountType": "Expense" },
+          "752201-Comunicacao - Telemoveis": { "account_number": "75220100", "accountType": "Expense" },
+          "752202-Comunicacao - Telefones": { "account_number": "75220200", "accountType": "Expense" },
+          "752203-Comunicacao - Internet": { "account_number": "75220300", "accountType": "Expense" },
+          "752204-Comunicacao - Correio E Fax": { "account_number": "75220400", "accountType": "Expense" },
+          "752211-Rendas De Imoveis - Escritorio": { "account_number": "75221100", "accountType": "Expense" },
+          "752213-Aluguer Equipamentos": { "account_number": "75221300", "accountType": "Expense" },
+          "752218-Custos Com Rendas": { "account_number": "75221800", "accountType": "Expense" },
+          "752221-Seguros - Viaturas": { "account_number": "75222100", "accountType": "Expense" },
+          "752222-Seguros - Instalacoes": { "account_number": "75222200", "accountType": "Expense" },
+          "752230-Deslocacoes E Estadas": { "account_number": "75223000", "accountType": "Expense" },
+          "752242-Despesas De Representacao": { "account_number": "75224200", "accountType": "Expense" },
+          "752270-Vigilancia E Seguranca": { "account_number": "75227000", "accountType": "Expense" },
+          "752280-Limpeza, Higiene E Conforto": { "account_number": "75228000", "accountType": "Expense" },
+          "752290-Publicidade E Propaganda": { "account_number": "75229000", "accountType": "Expense" },
+          "752300-Contencioso E Notariado": { "account_number": "75230000", "accountType": "Expense" },
+          "752310-Comissoes A Intermediarios": { "account_number": "75231000", "accountType": "Expense" },
+          "752321-Assistencia Tecnica - Nacionais": { "account_number": "75232100", "accountType": "Expense" },
+          "752322-Assistencia Tecnica - Estrangeiros": { "account_number": "75232200", "accountType": "Expense" },
+          "752330-Trabalhos Executados No Exterior": { "account_number": "75233000", "accountType": "Expense" },
+          "752340-Honorarios E Avencas - Informatica": { "account_number": "75234000", "accountType": "Expense" },
+          "752390-Outros Servicos": { "account_number": "75239000", "accountType": "Expense" },
+          "account_number": "752",
+          "isGroup": 1
+        },
+        "753-Impostos": {
+          "75311-Imposto De Selo": { "account_number": "75311000", "accountType": "Expense" },
+          "75312-IVA": { "account_number": "75312000", "accountType": "Expense" },
+          "75319-Impostos": { "account_number": "75319000", "accountType": "Expense" },
+          "account_number": "753",
+          "isGroup": 1
+        },
+        "758-Outros Custos E Perdas Operacionais": {
+          "7581-Outros Custos E Perdas Operacionais": { "account_number": "75810000", "accountType": "Expense" },
+          "7589-Outras Despesas e Encargos": { "account_number": "75890000", "accountType": "Round Off" },
+          "account_number": "758",
+          "isGroup": 1
+        },
+        "account_number": "75",
+        "isGroup": 1
+      },
+      "76-Custos Perdas Financeiros Gerais": {
+        "761-Juros": {
+          "7611-Juros De Emprestimos Bancarios": { "account_number": "76111000", "accountType": "Expense" },
+          "7612-Juros De Descobertos Bancarios": { "account_number": "76121000", "accountType": "Expense" },
+          "account_number": "761",
+          "isGroup": 1
+        },
+        "762-Diferencas De Cambios Desfavoraveis": {
+          "7621-Dif De Cambios Desfavoraveis - Realizadas": { "account_number": "76210000", "accountType": "Expense" },
+          "7622-Dif De Cambios Desfavoraveis - N Realizadas": { "account_number": "76220000", "accountType": "Expense" },
+          "account_number": "762",
+          "isGroup": 1
+        },
+        "767-Servicos Bancarios": {
+          "7671-Despesas Com Servicos Bancarios": { "account_number": "76710000", "accountType": "Expense" },
+          "account_number": "767",
+          "isGroup": 1
+        },
+        "account_number": "76",
+        "isGroup": 1
+      },
+      "77-Custos Perdas Finan. Filiais Assoc.": {
+        "771-Custos Perdas Finan. Filiais Assoc.": { "account_number": "771", "isGroup": 1 },
+        "account_number": "77",
+        "isGroup": 1
+      },
+      "78-Resultados Nao Operacionais": {
+        "781-Resultados Nao Operacionais": {
+          "7811-Retencao Na Fonte Nao Relevada": { "account_number": "78111000", "accountType": "Expense" },
+          "7812-Provisoes Cobranca Duvidosa": { "account_number": "78121000", "accountType": "Expense" },
+          "7813-Outros Riscos E Encargos": { "account_number": "78139000", "accountType": "Expense" },
+          "account_number": "781",
+          "isGroup": 1
+        },
+        "782-Resultados Nao Operacionais": {
+          "7821-Amortizacao Extraordinaria - Viaturas": { "account_number": "78214000", "accountType": "Expense" },
+          "account_number": "782",
+          "isGroup": 1
+        },        
+        "786-Resultados Nao Operacionais": {
+          "7861-Multas Fiscais": { "account_number": "78610000", "accountType": "Expense" },
+          "78611-Multas Nao Fiscais": { "account_number": "78611000", "accountType": "Expense" },
+          "account_number": "786",
+          "isGroup": 1
+        },        
+        "account_number": "78",
+        "isGroup": 1
+      },
+      "account_number": "7",
+      "rootType": "Expense",
+      "isGroup": 1
+    },
+    "8-Resultados": {
+      "81-Resultados Transitados": {
+        "811-Resultados Transitados": { "account_number": "81100000" },
+        "account_number": "81",
+        "isGroup": 1
+      },
+      "82-Resultados Operacionais": {
+        "8201-Vendas": { "account_number": "82010000" },
+        "8202-Prestacao De Servico": { "account_number": "82020000" },
+        "8203-Outros Proveitos Operacionais": { "account_number": "82030000" },
+        "8204-Variacao Inv. Prod.Acab./Vias Fab.": { "account_number": "82040000" },
+        "8205-Trabalhos Para A Propria Empresa": { "account_number": "82050000" },
+        "8206-Custo Merc.Vend.E Materias Cons.": { "account_number": "82060000" },
+        "8207-Custo Com Pessoal": { "account_number": "82070000" },
+        "8208-Amortizacoes Do Exercicio": { "account_number": "82080000" },
+        "8209-Outros Custos Operacionais": { "account_number": "82090000" },
+        "account_number": "82",
+        "isGroup": 1
+      },
+      "83-Resultados Financeiros": {
+        "831-Proveitos E Ganhos Financ.Gerais": { "account_number": "83100000" },
+        "832-Custos E Perdas Financeiros Gerais": { "account_number": "83200000" },
+        "account_number": "83",
+        "isGroup": 1
+      },
+      "84-Result.Finan.Filiais Associadas": {
+        "841-Proveitos E Ganhos Filiais E Assoc.": { "account_number": "84100000" },
+        "842-Custos E Perdas Em Filiais E Assoc.": { "account_number": "84200000" },
+        "account_number": "84",
+        "isGroup": 1
+      },
+      "85-Resultados Nao Operacionais": {
+        "851-Proveitos E Ganhos N.Operacionais": { "account_number": "85100000" },
+        "852-Custos E Perdas Nao Operacionais": { "account_number": "85200000" },
+        "account_number": "85",
+        "isGroup": 1
+      },
+      "86-Resultados Extraordinarios": {
+        "861-Proveitos E Ganhos Extraordinarios": { "account_number": "86100000" },
+        "862-Custos E Perdas Extraordinarios": { "account_number": "86200000" },
+        "account_number": "86",
+        "isGroup": 1
+      },
+      "87-Impostos Sobre Os Lucros": {
+        "871-Impostos S/Os Resultados Correntes": { "account_number": "87100000" },
+        "872-Impostos S/Resultados Extraord.": { "account_number": "87200000" },
+        "account_number": "87",
+        "isGroup": 1
+      },
+      "88-Resultados Liquidos Do Exercicio": {
+        "881-Resultados Operacionais": { "account_number": "88100000" },
+        "882-Resultados Financeiros Gerais": { "account_number": "88200000" },
+        "883-Resultados Em Filiais E Associadas": { "account_number": "88300000" },
+        "884-Resultados Nao Operacionais": { "account_number": "88400000" },
+        "885-Imposto Sobre Resultados Correntes": { "account_number": "88500000" },
+        "8886-Resultados Extraordinarios": { "account_number": "88860000" },
+        "887-Impostos S/Result.Extraordinarios": { "account_number": "88700000" },
+        "889-Transferencia P/Result. Transitados": { "account_number": "88900000" },
+        "account_number": "88",
+        "isGroup": 1
+      },
+      "account_number": "8",
+      "rootType": "Equity",
+      "isGroup": 1
+    }
+  }
+}
